@@ -1,0 +1,11 @@
+
+# Frontend
+ui/node_modules
+ui/build
+ui/.env.local
+
+# General
+.DS_Store
+*.log
+
+backend/vendor/
